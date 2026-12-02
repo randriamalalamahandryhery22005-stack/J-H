@@ -1,17 +1,5 @@
-JEUX D'HAZARD MADA OFISIALY — SITE WEB
-
-Fichiers :
-- index.html : structure et contenu du site
-- style.css : design responsive, couleurs et mise en page
-- script.js : menu mobile, année automatique et navigation
-- assets/portrait.jpg : photo de profil
-
-Publication :
-1. Décompressez le dossier.
-2. Importez tous les fichiers et le dossier assets dans GitHub ou Netlify.
-3. Gardez index.html à la racine du projet.
-4. Publiez le site.
-
-Personnalisation :
-- Les coordonnées et liens se trouvent dans index.html.
-- Les couleurs et le design se modifient dans style.css.
+VERSION AMELIOREE — JEUX D'HAZARD MADA OFISIALY
+Inclure tous les fichiers et le dossier assets dans GitHub/Netlify. Garder index.html à la racine.
+Le formulaire prépare un message WhatsApp que le visiteur vérifie puis envoie.
+La protection anti-copie bloque les gestes ordinaires mais ne peut empêcher les captures d'écran, les outils développeur ou l'accès au code source.
+Le lien Facebook est une recherche du nom de la page ; remplacez-le par l'URL directe si vous l'avez.

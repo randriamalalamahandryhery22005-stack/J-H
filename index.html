@@ -27,6 +27,8 @@
       <a href="#accueil" class="nav-link active">Accueil</a>
       <a href="#apropos" class="nav-link">À propos</a>
       <a href="#services" class="nav-link">Services</a>
+      <a href="#realisations" class="nav-link">Réalisations</a>
+      <a href="#faq" class="nav-link">FAQ</a>
       <a href="#contact" class="nav-link nav-contact">Me contacter <span>↗</span></a>
     </nav>
   </header>
@@ -86,19 +88,19 @@
           <div class="service-number">01</div><div class="service-icon">&lt;/&gt;</div>
           <h3>Développement Web</h3>
           <p>Création de sites Web modernes, rapides, responsive et adaptés aux mobiles.</p>
-          <a href="#contact">Parler de votre projet <span>↗</span></a>
+          <a href="#demande">Parler de votre projet <span>↗</span></a>
         </article>
         <article class="service-card featured">
           <div class="service-number">02</div><div class="service-icon">▣</div>
           <h3>Applications APK Mobile</h3>
           <p>Conception d'applications Android avec une interface claire et une navigation fluide.</p>
-          <a href="#contact">Parler de votre projet <span>↗</span></a>
+          <a href="#demande">Parler de votre projet <span>↗</span></a>
         </article>
         <article class="service-card">
           <div class="service-number">03</div><div class="service-icon">◈</div>
           <h3>Conception de sites</h3>
           <p>Design de pages professionnelles pour valoriser votre marque, vos services ou vos idées.</p>
-          <a href="#contact">Parler de votre projet <span>↗</span></a>
+          <a href="#demande">Parler de votre projet <span>↗</span></a>
         </article>
       </div>
     </section>
@@ -107,6 +109,36 @@
       <div class="cta-symbol">✦</div>
       <div><div class="section-kicker">UN PROJET EN TÊTE ?</div><h2>Construisons quelque chose<br><span>d'exceptionnel.</span></h2></div>
       <a class="button button-primary" href="https://wa.me/261383955105" target="_blank" rel="noopener">Parlons de votre idée <span>↗</span></a>
+    </section>
+
+
+    <section class="portfolio section-wrap" id="realisations">
+      <div class="section-heading"><div><div class="section-kicker">03 / SAVOIR-FAIRE</div><h2>Des solutions <span>digitales.</span></h2></div><p>Un accompagnement adapté à votre objectif, de la première idée à la mise en ligne.</p></div>
+      <div class="portfolio-grid">
+        <article class="portfolio-card"><div class="portfolio-top"><span>01 / WEB</span><b>&lt;/&gt;</b></div><div><h3>Site vitrine</h3><p>Présentez votre activité avec une présence en ligne claire et professionnelle.</p></div><span class="portfolio-tag">Responsive design</span></article>
+        <article class="portfolio-card portfolio-app"><div class="portfolio-top"><span>02 / MOBILE</span><b>▣</b></div><div><h3>Application mobile</h3><p>Offrez à vos utilisateurs une expérience fluide sur smartphone Android.</p></div><span class="portfolio-tag">Expérience mobile</span></article>
+        <article class="portfolio-card portfolio-ui"><div class="portfolio-top"><span>03 / DESIGN</span><b>✧</b></div><div><h3>Interface moderne</h3><p>Une présentation élégante, une navigation simple et des contenus bien organisés.</p></div><span class="portfolio-tag">UI / UX</span></article>
+      </div>
+      <p class="portfolio-note">Ces cartes présentent les types de prestations proposées, pas des projets clients déjà réalisés.</p>
+    </section>
+    <section class="faq section-wrap" id="faq">
+      <div class="section-heading"><div><div class="section-kicker">04 / QUESTIONS</div><h2>Questions <span>fréquentes.</span></h2></div><p>Quelques informations utiles avant de démarrer votre projet numérique.</p></div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Quels types de projets pouvez-vous développer ?</summary><p>Des sites vitrines, des pages Web, des interfaces adaptées aux mobiles et des applications Android au format APK.</p></details>
+        <details class="faq-item"><summary>Comment demander un devis ?</summary><p>Remplissez le formulaire ci-dessous. Votre description sera préparée dans WhatsApp pour échanger sur votre besoin.</p></details>
+        <details class="faq-item"><summary>Le site sera-t-il adapté aux téléphones ?</summary><p>Oui. L'interface est conçue pour s'adapter aux écrans de téléphone, tablette et ordinateur.</p></details>
+        <details class="faq-item"><summary>Comment suivre mon projet ?</summary><p>Les étapes et les détails du projet peuvent être convenus directement lors de notre échange.</p></details>
+      </div>
+    </section>
+    <section class="request section-wrap" id="demande">
+      <div class="request-copy"><div class="section-kicker">05 / VOTRE PROJET</div><h2>Parlons de votre <span>idée.</span></h2><p>Décrivez brièvement votre besoin. Le bouton préparera un message WhatsApp avec les informations saisies.</p><div class="request-tip">✦ Aucun envoi automatique : vous vérifiez le message avant de l'envoyer.</div></div>
+      <form class="request-form" id="projectForm">
+        <label for="clientName">Votre nom</label><input id="clientName" type="text" placeholder="Votre nom" maxlength="70" required>
+        <label for="projectType">Type de projet</label><select id="projectType" required><option value="">Choisir un service</option><option>Site Web</option><option>Application APK Mobile</option><option>Design / Interface</option><option>Autre demande</option></select>
+        <label for="projectDetails">Description du projet</label><textarea id="projectDetails" rows="4" maxlength="1000" placeholder="Expliquez votre idée en quelques phrases..." required></textarea>
+        <button class="button button-primary submit-button" type="submit">Préparer mon message WhatsApp <span>↗</span></button>
+        <p class="form-hint">Vos informations ne sont pas enregistrées sur ce site.</p>
+      </form>
     </section>
 
     <section class="contact section-wrap" id="contact">
@@ -128,6 +160,8 @@
     <p>© <span id="year"></span> Jeux D'Hazard Mada Ofisialy. Tous droits réservés.</p>
     <a href="#accueil" class="back-top">Retour en haut ↑</a>
   </footer>
+  <button class="to-top" id="toTop" aria-label="Retour en haut">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
