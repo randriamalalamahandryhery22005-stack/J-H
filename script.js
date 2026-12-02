@@ -14,7 +14,19 @@ toTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
 document.getElementById("projectForm").addEventListener("submit",event=>{
  event.preventDefault();const name=document.getElementById("clientName").value.trim(),type=document.getElementById("projectType").value,details=document.getElementById("projectDetails").value.trim();
  if(!name||!type||!details){showToast("Veuillez compléter tous les champs.");return;}
- const message=`Bonjour Jeux D'Hazard Mada Ofisialy !\\n\\nNom : ${name}\\nType de projet : ${type}\\nDescription : ${details}\\n\\nJe souhaite discuter de ce projet avec vous.`;
+const message = [
+  "Bonjour Jeux D'Hazard Mada Ofisialy !",
+  "",
+  "📩 DEMANDE DE PROJET",
+  "",
+  `👤 Nom : ${name}`,
+  `🛠️ Type de projet : ${type}`,
+  "",
+  "📝 Description :",
+  details,
+  "",
+  "Merci. Je souhaite discuter de ce projet avec vous."
+].join("\n");
  window.open(`https://wa.me/261383955105?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");showToast("Votre message WhatsApp est prêt à être vérifié.");
 });
 // Bloque les gestes de copie ordinaires ; les captures et l'accès au code source restent possibles.
