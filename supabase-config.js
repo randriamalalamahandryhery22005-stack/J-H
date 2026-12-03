@@ -1,4 +1,4 @@
-/* Renseignez les informations publiques de votre projet Supabase ici.
-   Ne placez JAMAIS la clé service_role dans un fichier accessible au navigateur. */
-window.JH_SUPABASE_URL = 'https://VOTRE-PROJET.supabase.co';
-window.JH_SUPABASE_ANON_KEY = 'VOTRE_CLE_ANON_OU_PUBLISHABLE';
+/* Configuration publique du projet Supabase JH MADA OFISIALY.
+   La clé publishable est destinée au navigateur. Ne jamais ajouter une clé service_role ici. */
+window.JH_SUPABASE_URL = 'https://gmsimfthzqrmlpvjbctz.supabase.co';
+window.JH_SUPABASE_ANON_KEY = 'sb_publishable_4Z5nOW2zjMXV60p2Wl44Sg_IwI-F5ao';
