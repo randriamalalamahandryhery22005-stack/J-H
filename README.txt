@@ -1,22 +1,19 @@
-JEUX D'HAZARD MADA OFISIALY — HYBRID PREMIUM V4
+JEUX D'HAZARD MADA OFISIALY — SITE VITRINE V5
 
-Fichiers :
-- index.html : page complète et interface Espace Client
-- style.css : design responsive premium
-- script.js : navigation, formulaire WhatsApp et interactions Espace Client
+Fichiers : index.html, style.css, script.js
 
-INSTALLATION
-1. Téléverser les trois fichiers à la racine du dépôt GitHub.
-2. Vérifier que index.html, style.css et script.js sont au même niveau.
-3. Déployer le dépôt sur Vercel.
+CHANGEMENTS V5
+- Le site s'ouvre uniquement sur Accueil.
+- Les autres rubriques sont affichées séparément via le menu (navigation par vues indépendantes).
+- À propos, Mentions légales et Confidentialité sont accessibles en bas de page et s'ouvrent chacune séparément.
+- L'adresse publique prévue utilise exclusivement le sous-domaine Vercel se terminant par .vercel.app.
+- Formulaire WhatsApp conservé avec retours à la ligne corrects.
+- Design responsive mobile/ordinateur conservé.
 
-IMPORTANT — ESPACE CLIENT
-L'Espace Client inclus dans cette version est une DÉMONSTRATION front-end locale.
-Identifiants de démonstration :
-E-mail : client@exemple.com
-Référence : JH-DEMO-001
+DÉPLOIEMENT VERCEL
+1. Importer le dossier contenant index.html, style.css et script.js dans un projet Vercel.
+2. Déployer en tant que site statique (aucune commande de build nécessaire).
+3. Dans Vercel > Settings > Domains, conserver/utiliser uniquement le domaine attribué se terminant par .vercel.app et ne pas ajouter de domaine personnalisé.
 
-Aucune authentification sécurisée, base de données, commande réelle, fichier client ou statut de projet n'est connecté. Pour un véritable espace privé multi-clients, il faudra connecter un backend (par exemple Supabase) avec authentification, règles d'accès, tables clients/projets/devis/fichiers et stockage sécurisé. Ne pas utiliser cette démonstration pour saisir des données confidentielles.
-
-Les tarifs sont indicatifs et doivent être confirmés par devis selon le périmètre du projet.
-Les aperçus portfolio sont des maquettes conceptuelles, pas des références clients réelles.
+IMPORTANT
+L'espace client reste une démonstration locale, sans authentification réelle ni base de données. Les mentions légales et la politique de confidentialité constituent une base à vérifier et compléter selon le statut juridique réel et les traitements effectivement activés avant publication.
