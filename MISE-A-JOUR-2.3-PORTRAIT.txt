@@ -1,0 +1,6 @@
+MISE À JOUR 2.3 — PORTRAIT DU CRÉATEUR
+
+Modification ciblée uniquement :
+- Ajout du portrait existant (assets/portrait.jpg) dans la zone Accueil.
+- Mise en valeur et ajustement responsive du portrait déjà présent dans À propos.
+- Aucun autre menu, contenu, fonctionnalité, configuration Supabase ou fichier métier n'a été modifié.
