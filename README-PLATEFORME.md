@@ -23,15 +23,3 @@
 
 ## Limite de livraison
 Le code est préparé, mais les comptes réels et la synchronisation ne fonctionneront qu’après création/configuration du projet Supabase avec vos propres identifiants. Aucun identifiant privé n’a été inventé ou intégré.
-
-
-## Mise à jour Premium 2.1
-- Accueil, Expertises, Réalisations, Tarifs, Méthode, FAQ et Contact enrichis.
-- À propos, Mentions légales et Confidentialité accessibles depuis le pied de page.
-- Espace client accessible depuis le bouton principal de navigation.
-- Couleur d'accent distincte pour chaque rubrique, y compris les pages légales.
-- Ajout de détails sur les prestations, les étapes de travail, les livrables, les questions fréquentes et la demande de devis.
-- Les exemples du portfolio restent explicitement identifiés comme des concepts, pas comme des projets clients réels.
-
-## Publication
-Déployez le contenu du dossier `J-H-main` sur votre hébergeur Vercel. Conservez ensemble `index.html`, `style.css`, `script.js`, `market-pricing.js`, `supabase-config.js`, `supabase-schema.sql` et le dossier `assets`.
