@@ -1,14 +1,12 @@
 (() => {
-  // Tarifs indicatifs adaptés à un freelance / studio indépendant à Madagascar.
+  // Tarifs de base en Ariary pour les sites Web et applications APK à Madagascar.
   // Les montants de référence sont définis en Ariary, puis convertis selon le taux FX.
   const services = [
-    { name: 'Landing page', group: 'Développement Web', low: 300000, high: 700000, desc: 'Page unique responsive, présentation claire, bouton de contact et formulaire simple.' },
-    { name: 'Site vitrine', group: 'Développement Web', low: 700000, high: 1800000, desc: 'Site professionnel de 3 à 6 pages, adapté au mobile, avec référencement de base.' },
-    { name: 'Site multipage / CMS', group: 'Développement Web', low: 1500000, high: 4000000, desc: 'Site de plusieurs rubriques avec gestion de contenu et fonctionnalités personnalisées modérées.' },
-    { name: 'Boutique e-commerce', group: 'Développement Web', low: 2500000, high: 7000000, desc: 'Catalogue, panier et gestion des commandes ; paiement et livraison chiffrés selon les intégrations.' },
-    { name: 'Application APK simple', group: 'Applications mobiles', low: 2000000, high: 5000000, desc: 'Application Android simple avec quelques écrans et fonctionnalités essentielles.' },
-    { name: 'Application APK évolutive', group: 'Applications mobiles', low: 5000000, high: 12000000, desc: 'Application avec comptes, base de données, API et fonctionnalités avancées selon le cahier des charges.' },
-    { name: 'Design UI / UX', group: 'Design', low: 300000, high: 1200000, desc: 'Maquettes d’interface et parcours utilisateur, selon le nombre d’écrans.' }
+    { name: 'Site vitrine essentiel', group: 'Création de sites Web', low: 50000, high: 150000, desc: 'Site léger et responsive, présentation de votre activité, coordonnées et contact direct.' },
+    { name: 'Site vitrine professionnel', group: 'Création de sites Web', low: 100000, high: 250000, desc: 'Plusieurs sections ou pages, identité visuelle soignée, formulaire et référencement de base.' },
+    { name: 'Site Web personnalisé', group: 'Création de sites Web', low: 180000, high: 450000, desc: 'Fonctionnalités personnalisées, espace dynamique ou catalogue selon le cahier des charges.' },
+    { name: 'Application APK essentielle', group: 'Applications Android', low: 100000, high: 250000, desc: 'Application Android légère, écrans essentiels et fonctionnalités simples.' },
+    { name: 'Application APK personnalisée', group: 'Applications Android', low: 180000, high: 450000, desc: 'Application Android avec parcours et fonctions adaptés au projet, selon sa complexité.' }
   ];
 
   const maintenance = [
