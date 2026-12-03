@@ -1,17 +1,22 @@
-JEUX D'HAZARD MADA OFISIALY — PREMIUM V3
+JEUX D'HAZARD MADA OFISIALY — HYBRID PREMIUM V4
 
 Fichiers :
-- index.html : page d'accueil et sections de présentation
-- style.css : design responsive desktop / mobile
-- script.js : navigation, animations, FAQ native, retour en haut et formulaire WhatsApp
+- index.html : page complète et interface Espace Client
+- style.css : design responsive premium
+- script.js : navigation, formulaire WhatsApp et interactions Espace Client
 
-Déploiement :
-1. Remplacer les anciens fichiers index.html, style.css et script.js par ceux-ci.
-2. Vérifier que les trois fichiers sont à la racine du projet.
-3. Publier / redéployer sur Vercel.
+INSTALLATION
+1. Téléverser les trois fichiers à la racine du dépôt GitHub.
+2. Vérifier que index.html, style.css et script.js sont au même niveau.
+3. Déployer le dépôt sur Vercel.
 
-Lien officiel affiché : https://jeux-d-hazard-mada-ofisialy-mg.vercel.app
-WhatsApp : +261 38 39 551 05
-E-mail : randriamalalamahandry04@gmail.com
+IMPORTANT — ESPACE CLIENT
+L'Espace Client inclus dans cette version est une DÉMONSTRATION front-end locale.
+Identifiants de démonstration :
+E-mail : client@exemple.com
+Référence : JH-DEMO-001
 
-Important : les visuels de la section Réalisations sont des maquettes conceptuelles illustratives, pas des projets clients réels. Les prix affichés sont indicatifs et doivent être confirmés par devis.
+Aucune authentification sécurisée, base de données, commande réelle, fichier client ou statut de projet n'est connecté. Pour un véritable espace privé multi-clients, il faudra connecter un backend (par exemple Supabase) avec authentification, règles d'accès, tables clients/projets/devis/fichiers et stockage sécurisé. Ne pas utiliser cette démonstration pour saisir des données confidentielles.
+
+Les tarifs sont indicatifs et doivent être confirmés par devis selon le périmètre du projet.
+Les aperçus portfolio sont des maquettes conceptuelles, pas des références clients réelles.

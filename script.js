@@ -1,57 +1,7 @@
-const menuToggle = document.getElementById('menuToggle');
-const navigation = document.getElementById('navigation');
-menuToggle?.addEventListener('click', () => {
-  const opened = navigation.classList.toggle('open');
-  menuToggle.setAttribute('aria-expanded', String(opened));
-  menuToggle.setAttribute('aria-label', opened ? 'Fermer le menu' : 'Ouvrir le menu');
-});
-document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => {
-  navigation.classList.remove('open'); menuToggle?.setAttribute('aria-expanded','false');
-}));
-document.getElementById('year').textContent = new Date().getFullYear();
-
-// Active navigation based on the section visible on screen.
-const navLinks = [...document.querySelectorAll('.nav-link')];
-const sections = [...document.querySelectorAll('main section[id]')];
-if ('IntersectionObserver' in window) {
-  const sectionObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting) navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
-  }), { rootMargin: '-35% 0px -55% 0px' });
-  sections.forEach(section => sectionObserver.observe(section));
-}
-
-// Gentle entrance animation; content remains visible when reduced motion is preferred.
-const revealItems = document.querySelectorAll('.hero-copy,.hero-art,.expertise-card,.showcase-item,.price-card,.process-track article');
-if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-  revealItems.forEach(item => item.classList.add('reveal'));
-  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
-    if (entry.isIntersecting) { entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
-  }), { threshold: 0.12 });
-  revealItems.forEach(item => revealObserver.observe(item));
-}
-
-const backTop = document.getElementById('backTop');
-window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 550), { passive: true });
-backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-
-// The visitor reviews the prepared message in WhatsApp before sending it.
-document.getElementById('quoteForm').addEventListener('submit', event => {
-  event.preventDefault();
-  const data = new FormData(event.currentTarget);
-  const message = [
-    'Bonjour Jeux D\'Hazard Mada Ofisialy,',
-    '',
-    'Je souhaite demander un devis pour un projet.',
-    '',
-    `Nom : ${data.get('name')}`,
-    `Type de projet : ${data.get('project')}`,
-    `Budget estimé : ${data.get('budget')}`,
-    `Délai souhaité : ${data.get('deadline')}`,
-    '',
-    'Description du projet :',
-    data.get('details'),
-    '',
-    'Je souhaite discuter de ce projet avec vous.'
-  ].join('\n');
-  window.open(`https://wa.me/261383955105?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
-});
+const $=s=>document.querySelector(s);const menu=$('#menuToggle'),nav=$('#navigation'),modal=$('#portalModal'),toast=$('#toast');
+function notify(t){toast.textContent=t;toast.classList.add('show');clearTimeout(notify.timer);notify.timer=setTimeout(()=>toast.classList.remove('show'),3000)}
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});document.querySelectorAll('.nav-link').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));$('#year').textContent=new Date().getFullYear();
+function openPortal(){modal.classList.add('open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden'}function closePortal(){modal.classList.remove('open');modal.setAttribute('aria-hidden','true');document.body.style.overflow=''}$('#openPortal').addEventListener('click',openPortal);$('#openPortal2').addEventListener('click',openPortal);document.querySelectorAll('[data-close]').forEach(x=>x.addEventListener('click',closePortal));document.addEventListener('keydown',e=>{if(e.key==='Escape')closePortal()});
+$('#projectForm').addEventListener('submit',e=>{e.preventDefault();const name=$('#clientName').value.trim(),email=$('#clientEmail').value.trim(),type=$('#projectType').value,budget=$('#budget').value,details=$('#projectDetails').value.trim();const message=['Bonjour Jeux D\'Hazard Mada Ofisialy !','','Nom : '+name,'E-mail : '+email,'Projet : '+type,'Budget : '+budget,'Description : '+details,'','Je souhaite recevoir des informations et un devis.'].join('\n');window.open('https://wa.me/261383955105?text='+encodeURIComponent(message),'_blank','noopener,noreferrer')});
+$('#portalForm').addEventListener('submit',e=>{e.preventDefault();const email=$('#portalEmail').value.trim().toLowerCase(),ref=$('#portalRef').value.trim().toUpperCase();if(email==='client@exemple.com'&&ref==='JH-DEMO-001'){$('#portalLogin').hidden=true;$('#portalDashboard').hidden=false;$('#portalWelcome').textContent='Bonjour, client !'}else{notify('Référence non reconnue. Pour un suivi réel, contactez le studio.')}});$('#portalLogout').addEventListener('click',()=>{$('#portalDashboard').hidden=true;$('#portalLogin').hidden=false;$('#portalForm').reset()});$('#portalMessage').addEventListener('click',()=>window.open('https://wa.me/261383955105?text='+encodeURIComponent('Bonjour, je souhaite obtenir une mise à jour sur mon projet.'),'_blank','noopener,noreferrer'));
+if('IntersectionObserver'in window){const io=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('.nav-link').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id));}}),{rootMargin:'-35% 0px -55% 0px'});document.querySelectorAll('main section[id]').forEach(s=>io.observe(s))}
