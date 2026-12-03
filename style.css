@@ -7,3 +7,24 @@
 .page-view[hidden]{display:none!important}.page-view{min-height:62vh;animation:pageIn .24s ease both}@keyframes pageIn{from{opacity:.35;transform:translateY(5px)}to{opacity:1;transform:none}}
 .legal-page{padding-block:90px 110px;max-width:900px}.legal-page h1{font:800 clamp(36px,5vw,58px)/1.1 Manrope;margin:18px 0 32px}.legal-page h1 span,.legal-page h2{color:var(--green)}.legal-page h2{font:700 20px Manrope;margin:30px 0 10px}.legal-page p{font-size:13px;line-height:1.95;color:#b7c5b8;margin:0 0 18px}.legal-page p b{color:#e1e9df}.footer-links{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}.footer-links a{font-size:10px;color:var(--gold)}
 @media(max-width:760px){footer{gap:18px}.footer-links{width:100%;order:2;gap:17px}.footer-links a{font-size:10px}}
+
+
+/* V6 — profil propriétaire et protection anti-copie côté navigateur */
+.profile-section{padding-block:82px 100px}
+.profile-layout{display:grid;grid-template-columns:minmax(240px,.78fr) 1.22fr;gap:55px;align-items:center;margin-top:28px}
+.profile-photo-wrap{position:relative;max-width:390px;justify-self:center;width:100%;padding:10px;border:1px solid rgba(167,228,119,.3);border-radius:14px;background:linear-gradient(145deg,#172b1b,#09150d);box-shadow:0 22px 65px #0008}
+.profile-photo{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 30%;border-radius:8px}
+.profile-photo-label{position:absolute;left:22px;right:22px;bottom:22px;padding:12px;background:rgba(5,16,9,.82);backdrop-filter:blur(8px);border:1px solid rgba(167,228,119,.25);border-radius:5px;color:var(--green);font-size:9px;letter-spacing:1.5px;text-align:center}
+.profile-tag{font-size:9px;letter-spacing:2px;color:var(--gold);margin-bottom:13px}
+.profile-details h1{font:800 clamp(32px,4.5vw,52px)/1.12 Manrope;letter-spacing:-1.8px;margin:0 0 17px}
+.profile-details h1 span,.profile-about-note h2 span{color:var(--green)}
+.profile-details h2{font:600 16px/1.6 Manrope;color:#dce8dc;margin:0 0 18px}
+.profile-details p,.profile-about-note p{font-size:13px;line-height:1.9;color:var(--muted);max-width:650px}
+.profile-details .skill-pills{display:flex;flex-wrap:wrap;gap:8px;margin:23px 0}
+.profile-details .skill-pills span{padding:8px 11px;border:1px solid var(--line);border-radius:30px;color:#c3d1c3;font-size:9px}
+.profile-about-note{margin-top:65px;padding:28px;border:1px solid var(--line);border-radius:9px;background:linear-gradient(120deg,#102217,#0a160e)}
+.profile-about-note h2{font:700 22px Manrope;margin:0 0 10px}
+.profile-about-note p{margin:0}
+html,body,body *:not(input):not(textarea):not(select):not(option):not([contenteditable="true"]){-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none}
+img,svg{-webkit-user-drag:none;user-drag:none}
+@media(max-width:760px){.profile-layout{grid-template-columns:1fr;gap:32px}.profile-photo-wrap{max-width:300px}.profile-details{text-align:center}.profile-details .skill-pills{justify-content:center}.profile-about-note{margin-top:42px;padding:22px}.profile-section{padding-block:58px 75px}}
