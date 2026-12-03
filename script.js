@@ -1,11 +1,57 @@
-const menuToggle=document.getElementById("menuToggle"),mobileNav=document.getElementById("mobileNav"),toTop=document.getElementById("toTop"),toast=document.getElementById("toast");
-function showToast(message){if(!toast)return;toast.textContent=message;toast.classList.add("show");clearTimeout(showToast.timer);showToast.timer=setTimeout(()=>toast.classList.remove("show"),2800);}
-if(menuToggle&&mobileNav){menuToggle.addEventListener("click",()=>{const opened=mobileNav.classList.toggle("open");menuToggle.setAttribute("aria-expanded",String(opened));menuToggle.setAttribute("aria-label",opened?"Fermer le menu":"Ouvrir le menu");});mobileNav.querySelectorAll("a").forEach(link=>link.addEventListener("click",()=>{mobileNav.classList.remove("open");menuToggle.setAttribute("aria-expanded","false");}));}
-document.querySelectorAll(".year").forEach(el=>el.textContent=new Date().getFullYear());
-window.addEventListener("scroll",()=>{if(toTop)toTop.classList.toggle("visible",window.scrollY>420);},{passive:true});if(toTop)toTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
-const form=document.getElementById("projectForm");if(form)form.addEventListener("submit",event=>{event.preventDefault();const name=document.getElementById("clientName").value.trim(),email=document.getElementById("clientEmail")?.value.trim()||"",type=document.getElementById("projectType").value,details=document.getElementById("projectDetails").value.trim();if(!name||!type||!details){showToast("Veuillez compléter les champs obligatoires.");return;}const message=["Bonjour Jeux D'Hazard Mada Ofisialy !","","📩 DEMANDE DE PROJET","",`👤 Nom : ${name}`,email?`✉️ E-mail : ${email}`:"",`🛠️ Type de projet : ${type}`,"","📝 Description :",details,"","Merci. Je souhaite discuter de ce projet avec vous."].filter((line,index,arr)=>line!==""||arr[index-1]!=="").join("\n");window.open(`https://wa.me/261383955105?text=${encodeURIComponent(message)}`,"_blank","noopener,noreferrer");showToast("Votre message WhatsApp est prêt. Vérifiez-le avant l'envoi.");});
-// La limitation de copie ordinaire ne peut empêcher les captures d'écran ni l'accès au code source.
-document.addEventListener("contextmenu",e=>{if(!e.target.closest("input,textarea,select"))e.preventDefault();});
-["copy","cut"].forEach(type=>document.addEventListener(type,e=>{if(!e.target.closest("input,textarea,select")){e.preventDefault();showToast("La copie du contenu de cette page est désactivée.");}}));
-document.addEventListener("selectstart",e=>{if(!e.target.closest("input,textarea,select"))e.preventDefault();});
-document.addEventListener("dragstart",e=>{if(!e.target.closest("input,textarea,select"))e.preventDefault();});
+const menuToggle = document.getElementById('menuToggle');
+const navigation = document.getElementById('navigation');
+menuToggle?.addEventListener('click', () => {
+  const opened = navigation.classList.toggle('open');
+  menuToggle.setAttribute('aria-expanded', String(opened));
+  menuToggle.setAttribute('aria-label', opened ? 'Fermer le menu' : 'Ouvrir le menu');
+});
+document.querySelectorAll('.nav a').forEach(link => link.addEventListener('click', () => {
+  navigation.classList.remove('open'); menuToggle?.setAttribute('aria-expanded','false');
+}));
+document.getElementById('year').textContent = new Date().getFullYear();
+
+// Active navigation based on the section visible on screen.
+const navLinks = [...document.querySelectorAll('.nav-link')];
+const sections = [...document.querySelectorAll('main section[id]')];
+if ('IntersectionObserver' in window) {
+  const sectionObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === `#${entry.target.id}`));
+  }), { rootMargin: '-35% 0px -55% 0px' });
+  sections.forEach(section => sectionObserver.observe(section));
+}
+
+// Gentle entrance animation; content remains visible when reduced motion is preferred.
+const revealItems = document.querySelectorAll('.hero-copy,.hero-art,.expertise-card,.showcase-item,.price-card,.process-track article');
+if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  revealItems.forEach(item => item.classList.add('reveal'));
+  const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+    if (entry.isIntersecting) { entry.target.classList.add('in-view'); revealObserver.unobserve(entry.target); }
+  }), { threshold: 0.12 });
+  revealItems.forEach(item => revealObserver.observe(item));
+}
+
+const backTop = document.getElementById('backTop');
+window.addEventListener('scroll', () => backTop.classList.toggle('visible', window.scrollY > 550), { passive: true });
+backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+// The visitor reviews the prepared message in WhatsApp before sending it.
+document.getElementById('quoteForm').addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(event.currentTarget);
+  const message = [
+    'Bonjour Jeux D\'Hazard Mada Ofisialy,',
+    '',
+    'Je souhaite demander un devis pour un projet.',
+    '',
+    `Nom : ${data.get('name')}`,
+    `Type de projet : ${data.get('project')}`,
+    `Budget estimé : ${data.get('budget')}`,
+    `Délai souhaité : ${data.get('deadline')}`,
+    '',
+    'Description du projet :',
+    data.get('details'),
+    '',
+    'Je souhaite discuter de ce projet avec vous.'
+  ].join('\n');
+  window.open(`https://wa.me/261383955105?text=${encodeURIComponent(message)}`, '_blank', 'noopener');
+});
