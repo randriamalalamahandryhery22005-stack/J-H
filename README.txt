@@ -7,3 +7,6 @@ Le formulaire prépare un message WhatsApp que le visiteur vérifie puis envoie 
 Aucun tarif ou avis client fictif n'est affiché. Complétez les mentions légales avec les informations réelles avant publication.
 La protection anti-copie limite les gestes ordinaires mais ne bloque pas les captures d'écran, les outils développeur ni l'accès au code source.
 Remplacez le lien de recherche Facebook par l'URL directe de votre Page si disponible.
+
+Adresse publique prévue : https://jeux-d-hazard-mada-ofisialy-mg.vercel.app
+Les tarifs affichés sont des prix de départ indicatifs en ariary ; confirmer chaque projet par devis.
