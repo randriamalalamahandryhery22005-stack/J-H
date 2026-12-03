@@ -1,0 +1,19 @@
+JH MADA OFISIALY — PLATEFORME PREMIUM 2.1
+
+Rubriques complétées :
+- Accueil
+- Expertises
+- Réalisations
+- Tarifs
+- Méthode
+- FAQ
+- Contact
+- Espace client (ouverture via le bouton de navigation)
+- À propos
+- Mentions légales
+- Confidentialité
+
+Chaque rubrique possède maintenant une couleur d'accent distincte.
+Les pages légales restent accessibles dans le pied de page.
+Les identifiants publics Supabase déjà présents dans supabase-config.js sont conservés.
+Le schéma SQL et la configuration Supabase doivent être déployés/activés côté Supabase avant utilisation réelle.
